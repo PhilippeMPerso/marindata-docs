@@ -1,3 +1,11 @@
+## [v0.1.5] - 2026-11-28
+
+### Nouveautés
+- FIX: utilisation de id (et pas name) pour appeler l'API
+(nécessite d'aller resélectionner le port dans chaque équipement existant)
+
+---
+
 ## [v0.1.4] - 2026-11-15
 
 ### Nouveautés
