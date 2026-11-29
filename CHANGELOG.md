@@ -1,3 +1,12 @@
+## [v0.2.0] - 2026-11-29
+
+### Nouveautés
+- Ajout d'informations supplémentaires (Tendance, Marnage, etc...)
+dont un champ JSON avec les informations extrema
+- Ajout d'un widget pour la Tendance
+
+---
+
 ## [v0.1.6] - 2026-11-29
 
 ### Nouveautés
