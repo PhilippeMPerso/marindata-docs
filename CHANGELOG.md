@@ -1,3 +1,10 @@
+## [v0.2.1] - 2026-11-29
+
+### Nouveautés
+- Ajout des informations sur les vagues, la houle et l'état de la mer, dont un widget pour la direction
+
+---
+
 ## [v0.2.0] - 2026-11-29
 
 ### Nouveautés
