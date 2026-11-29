@@ -1,3 +1,11 @@
+## [v0.1.6] - 2026-11-29
+
+### Nouveautés
+- Ajout de la température de surface
+(option à valider dans l'équipement)
+
+---
+
 ## [v0.1.5] - 2026-11-28
 
 ### Nouveautés
