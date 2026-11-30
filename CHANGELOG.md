@@ -1,3 +1,10 @@
+## [v0.3.0] - 2026-11-30
+
+### Nouveautés
+- Ajout d'un template optionnel
+
+---
+
 ## [v0.2.2] - 2026-11-29
 
 ### Nouveautés
