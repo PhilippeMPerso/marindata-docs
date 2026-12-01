@@ -1,3 +1,15 @@
+## [v0.3.1] - 2026-12-01
+
+### Nouveautés
+- Réglage du template dashboard
+- Ajustement version mobile
+- Champs historisés cliquables dans le template
+- FIX: Liaison de "Utiliser template" avec "Template de widget" des paramètres avancés
+(nécessite de resélectionner l'option dans les équipements)
+- Suppression du bouton Commandes avancées
+
+---
+
 ## [v0.3.0] - 2026-11-30
 
 ### Nouveautés
