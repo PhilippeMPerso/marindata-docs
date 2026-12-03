@@ -1,3 +1,13 @@
+## [v0.3.2] - 2026-12-03
+
+### Nouveautés
+- Mutualisation des scripts entre les versions dashboard et mobile du template
+- Mutualisation des styles entre les versions dashboard et mobile du template
+- Simplification du DOM du template
+- FIX: Amélioration des couleurs du template en mode "light"
+
+---
+
 ## [v0.3.1] - 2026-12-01
 
 ### Nouveautés
