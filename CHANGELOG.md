@@ -1,3 +1,10 @@
+## [v0.3.3] - 2026-12-03
+
+### Nouveautés
+- FIX: Ajout d'un paramètre de version aux CSS et JS pour éviter le cache navigateur
+
+---
+
 ## [v0.3.2] - 2026-12-03
 
 ### Nouveautés
