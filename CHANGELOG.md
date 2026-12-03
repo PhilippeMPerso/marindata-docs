@@ -1,3 +1,11 @@
+## [v0.4.0] - 2026-12-03
+
+### Nouveautés
+- Ajout du numéro de version dans la page de configuration
+- Réorganisation du code source du démon
+
+---
+
 ## [v0.3.3] - 2026-12-03
 
 ### Nouveautés
