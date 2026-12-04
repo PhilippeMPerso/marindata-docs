@@ -3,6 +3,7 @@
 ### Nouveautés
 - FIX: Le bouton refresh ne se masque pas en mode édition
 - FIX: Problème d'initialisation du template lors de la sauvegarde d'un dashboard
+- FIX: La flèche de la houle indiquait la direction inverse
 - Ajout du tableau des extrêmes
 
 ---
