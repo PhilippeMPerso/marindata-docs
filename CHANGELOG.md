@@ -1,3 +1,10 @@
+## [v0.4.1] - 2026-12-04
+
+### Nouveautés
+- Fichier css non chargé dans les designs
+
+---
+
 ## [v0.4.0] - 2026-12-03
 
 ### Nouveautés
