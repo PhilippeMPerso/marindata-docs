@@ -1,7 +1,16 @@
+## [v0.5.0] - 2026-12-04
+
+### Nouveautés
+- FIX: Le bouton refresh ne se masque pas en mode édition
+- FIX: Problème d'initialisation du template lors de la sauvegarde d'un dashboard
+- Ajout du tableau des extrêmes
+
+---
+
 ## [v0.4.1] - 2026-12-04
 
 ### Nouveautés
-- Fichier css non chargé dans les designs
+- FIX: Fichier css non chargé dans les designs
 
 ---
 
