@@ -1,3 +1,10 @@
+## [v0.5.2] - 2026-12-05
+
+### Nouveautés
+- Ajout de contraintes en mode édition du design
+
+---
+
 ## [v0.5.1] - 2026-12-05
 
 ### Nouveautés
