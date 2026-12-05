@@ -1,3 +1,12 @@
+## [v0.5.1] - 2026-12-05
+
+### Nouveautés
+- Fusion des templates dashboard et mobile pour facilité la maintenance
+- Fix: Gestion des erreurs si un port n'a pas de données marines
+- FIX: Gestion du redimensionnement des tuiles dans le Dashboard
+
+---
+
 ## [v0.5.0] - 2026-12-04
 
 ### Nouveautés
