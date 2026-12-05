@@ -1,3 +1,10 @@
+## [v0.5.3] - 2026-12-05
+
+### Nouveautés
+- FIX: Restauration du titre de le tuile en mode Dashboard
+
+---
+
 ## [v0.5.2] - 2026-12-05
 
 ### Nouveautés
