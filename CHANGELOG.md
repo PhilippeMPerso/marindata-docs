@@ -1,3 +1,11 @@
+## [v1.0.0] - 2026-12-06
+
+### Nouveautés
+- Version candidate pour le passage en stable!
+- Masquage de la clé API dans l'interface de configuration
+
+---
+
 ## [v0.5.3] - 2026-12-05
 
 ### Nouveautés
