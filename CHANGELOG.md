@@ -1,3 +1,10 @@
+## [v1.0.1] - 2026-12-08
+
+### Nouveautés
+- FIX: Problème d'initialisation de la tuile dans certains designs
+
+---
+
 ## [v1.0.0] - 2026-12-06
 
 ### Nouveautés
