@@ -10,11 +10,11 @@ La tuile est découpée en plusieurs zones:
 
 Mode Dark
 
-<img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_dark.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_open_dark.png" />
+<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_dark.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_open_dark.png" />
 
 Mode Light
 
-<img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light_open.png" />
+<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light_open.png" />
 
 
 ## Structure
@@ -29,7 +29,7 @@ Plugin Jeedom V4 avec architecture PHP minimaliste et démon Node.js.
 
 Générer une clé sur le site https://api-maree.fr/. La renseigner ici:
 
-<img width="966" height="300" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Configuration.png" />
+<img width="966" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Configuration.png" />
 
 Ne pas modifier le port interne du démon, sauf s'il est déjà utilisé par une autre application.
 
@@ -37,10 +37,10 @@ Ne pas modifier le port interne du démon, sauf s'il est déjà utilisé par une
 
 Créer ensuite un ou plusieurs équipements selon les ports qui vous intéressent:
 
-<img width="966" height="340" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Equipement.png" />
+<img width="966" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Equipement.png" />
 
 Si les coordonnées GPS sont disponibles pour le port sélectionné, le plugin appelle Open-Meteo Marine pour récupérer la température de surface et d'autres informations marines lorsque l'option est activée sur l'équipement. 
 
 Le plugin fournit une tuile (template) optionnelle.
 
-<img width="966" height="340" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Equipement_temperature.png" />
+<img width="966" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Equipement_temperature.png" />
