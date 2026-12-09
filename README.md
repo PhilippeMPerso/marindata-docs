@@ -10,11 +10,11 @@ La tuile est découpée en plusieurs zones:
 
 Mode Dark
 
-<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_dark.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_open_dark.png" />
+<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_dark.png" />  <img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_open_dark.png" />
 
 Mode Light
 
-<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light.png" />  <img width="280" height="320" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light_open.png" />
+<img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light.png" />  <img height="500" alt="image" src="https://philippemperso.github.io/marindata-docs/images/Template_light_open.png" />
 
 
 ## Structure
