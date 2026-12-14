@@ -1,3 +1,10 @@
+## [v1.0.2] - 2026-12-14
+
+### Nouveautés
+- Amélioration des logs
+
+---
+
 ## [v1.0.1] - 2026-12-08
 
 ### Nouveautés
