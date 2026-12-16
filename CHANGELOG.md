@@ -1,3 +1,10 @@
+## [v1.0.3] - 2026-12-16
+
+### Nouveautés
+- FIX: Suppression de l'effet "flash" de la tuile sans température
+
+---
+
 ## [v1.0.2] - 2026-12-14
 
 ### Nouveautés
